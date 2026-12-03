@@ -24,6 +24,7 @@ Cada sesión incluye presentación, diapositivas y material complementario listo
 | 🧭 [Copilot Frontier: tour guiado por lo último](./copilot-frontier-tour-guiado-bizzsummit/) | BizzSummit 2026 · Skills en Agent Builder · Browser Use de Cowork · App Builder | PDF · Imagen | [Abrir](./copilot-frontier-tour-guiado-bizzsummit/) |
 | 👨‍🍳 [Cowork: la cocina de la IA](./cowork-la-cocina-de-la-ia/) | Microsoft 365 Live 2026 · Cowork y WorkIQ · Skills · Adopción y Copilot Credits · Demos en directo | PDF · Imagen | [Abrir](./cowork-la-cocina-de-la-ia/) |
 | 🧰 [De los prompts a la productividad: las Skills de Copilot](./skills-copilot-companero-m365live/) | Microsoft 365 Live 2026 · Prompt vs. agente vs. Skill · PowerPoint, Agent Builder y Cowork · 5 demos | PDF · Imagen · Kit de demos | [Abrir](./skills-copilot-companero-m365live/) |
+| 🔑 [Copilot se ha flipado: ¿le damos las llaves?](./copilot-se-ha-flipado-nonprofit-day/) | #NonProfitDay 2026 · Chat vs Editar con Copilot · Skills · Riesgos · Demo con 5 vídeos | PDF · Imagen · Vídeos · Prompts | [Abrir](./copilot-se-ha-flipado-nonprofit-day/) |
 
 ---
 
