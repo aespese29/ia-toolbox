@@ -17,7 +17,7 @@ Session from **#NonProfitDay 2026** (Non Profit Community Day Spain) on how Copi
 
 ## Available material
 
-- [Presentation (PDF)](presentacion.pdf) · original interactive version: [presentacion.html](presentacion.html)
+- [Presentation (PDF)](presentacion.pdf)
 - [Demo prompts](prompts.md) ready to copy and reuse
 - [Demo data (Excel, fictional)](Demo_Donaciones_ONG_ficticia.xlsx)
 - Demo videos (no audio, with title and prompt overlaid at the start):

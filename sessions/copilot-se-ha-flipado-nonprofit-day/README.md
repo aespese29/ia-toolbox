@@ -17,7 +17,7 @@ Sesión del **#NonProfitDay 2026** (Non Profit Community Day Spain) sobre cómo 
 
 ## Material disponible
 
-- [Presentación (PDF)](presentacion.pdf) · versión interactiva original: [presentacion.html](presentacion.html)
+- [Presentación (PDF)](presentacion.pdf)
 - [Prompts de la demo](prompts.md) para copiar y reutilizar
 - [Datos de la demo (Excel, ficticios)](Demo_Donaciones_ONG_ficticia.xlsx)
 - Vídeos de la demo (sin audio, con título y prompt superpuestos al inicio):
