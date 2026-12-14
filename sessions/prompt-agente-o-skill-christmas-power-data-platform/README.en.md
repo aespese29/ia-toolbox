@@ -2,6 +2,8 @@
 
 [Spanish](README.md) · [English](README.en.md)
 
+![Prompt, agente o skill · Christmas Power Data Platform 2026](cover.png)
+
 Session delivered at **Christmas Power Data Platform 2026** (Friday, December 11, 2026). A practical guide to deciding in 10 seconds whether you need a prompt, an agent, or a skill, with a live demo on a data use case: the weekly sales report built from an Excel file.
 
 ## Content
@@ -14,7 +16,8 @@ Session delivered at **Christmas Power Data Platform 2026** (Friday, December 11
 
 ## Available material
 
-- Interactive session presentation (`presentacion.html`): open it in a browser and navigate with the keyboard arrows
+- Session presentation (PDF)
+- Official session cover
 - Demo kit (`kit-demos/`): demo data and prompts
 
 ## Demo kit
