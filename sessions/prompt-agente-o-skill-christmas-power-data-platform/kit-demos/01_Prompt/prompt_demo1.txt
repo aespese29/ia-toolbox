@@ -1,0 +1,29 @@
+DEMO 1 · EL PROMPT
+Adjunta 04_Datos/ventas_semana.xlsx en Copilot y pega el prompt.
+
+──────────────────────────────────────────────
+VERSIÓN COMPLETA (la "buena")
+──────────────────────────────────────────────
+Actúa como analista de datos.
+Con este Excel de ventas:
+- ventas totales y ticket medio
+- variación vs. semana anterior
+- top 5 de productos
+- anomalías (picos o caídas raras)
+Separa datos de interpretación.
+No inventes cifras.
+
+──────────────────────────────────────────────
+VERSIÓN "SE ME OLVIDA UNA REGLA" (para la 2.ª ejecución)
+──────────────────────────────────────────────
+Actúa como analista de datos.
+Con este Excel de ventas:
+- ventas totales y ticket medio
+- top 5 de productos
+- anomalías (picos o caídas raras)
+Separa datos de interpretación.
+No inventes cifras.
+
+Qué enseñar: sin la comparación con la semana anterior, el informe ya no
+cuenta que la semana 51 crece, ni distingue cuánto de ese crecimiento es real.
+Cada ejecución sale con una estructura distinta.

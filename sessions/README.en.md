@@ -25,7 +25,7 @@ Each session includes a presentation, slides, and supplementary material ready t
 | 👨‍🍳 [Cowork: the AI kitchen](./cowork-la-cocina-de-la-ia/) | Microsoft 365 Live 2026 · Cowork and WorkIQ · Skills · Adoption and Copilot Credits · Live demos | PDF · Image | [Open](./cowork-la-cocina-de-la-ia/) |
 | 🧰 [From prompts to productivity: Copilot Skills](./skills-copilot-companero-m365live/) | Microsoft 365 Live 2026 · Prompt vs. agent vs. Skill · PowerPoint, Agent Builder, and Cowork · 5 demos | PDF · Image · Demo kit | [Open](./skills-copilot-companero-m365live/) |
 | 🔑 [Copilot has gone wild: do we hand over the keys?](./copilot-se-ha-flipado-nonprofit-day/) | #NonProfitDay 2026 · Chat vs Edit with Copilot · Skills · Risks · Demo with 5 videos | PDF · Image · Videos · Prompts | [Open](./copilot-se-ha-flipado-nonprofit-day/) |
-
+| 🎄 [Prompt, agent, or skill: which one do I use and when?](./prompt-agente-o-skill-christmas-power-data-platform/) | Christmas Power Data Platform 2026 · Prompt vs. agent vs. skill · Demo with a data use case | HTML presentation · Demo kit | [Open](./prompt-agente-o-skill-christmas-power-data-platform/) |
 ---
 
 ## 📥 Download materials
