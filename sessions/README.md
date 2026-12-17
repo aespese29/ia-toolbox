@@ -26,6 +26,7 @@ Cada sesión incluye presentación, diapositivas y material complementario listo
 | 🧰 [De los prompts a la productividad: las Skills de Copilot](./skills-copilot-companero-m365live/) | Microsoft 365 Live 2026 · Prompt vs. agente vs. Skill · PowerPoint, Agent Builder y Cowork · 5 demos | PDF · Imagen · Kit de demos | [Abrir](./skills-copilot-companero-m365live/) |
 | 🔑 [Copilot se ha flipado: ¿le damos las llaves?](./copilot-se-ha-flipado-nonprofit-day/) | #NonProfitDay 2026 · Chat vs Editar con Copilot · Skills · Riesgos · Demo con 5 vídeos | PDF · Imagen · Vídeos · Prompts | [Abrir](./copilot-se-ha-flipado-nonprofit-day/) |
 | 🎄 [Prompt, agente o skill: ¿cuál uso y cuándo?](./prompt-agente-o-skill-christmas-power-data-platform/) | Christmas Power Data Platform 2026 · Prompt vs. agente vs. skill · Demo con un caso de datos | PDF · Imagen · Kit de demos | [Abrir](./prompt-agente-o-skill-christmas-power-data-platform/) |
+| 🧭 [Copilot no era el destino. Era el punto de partida.](./copilot-punto-de-partida-cloud-champion/) | Cloud Champion 2026 · De usar Copilot a rediseñar procesos · Simplificar, automatizar o eliminar · Demo en directo | PDF · Imagen | [Abrir](./copilot-punto-de-partida-cloud-champion/) |
 ---
 
 ## 📥 Descargar materiales
